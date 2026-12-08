@@ -1,0 +1,15 @@
+{
+  "seeds": [
+    42,
+    43,
+    44
+  ],
+  "model": "cnn_lstm",
+  "comparison": "lstm",
+  "bootstrap_repetitions": 5000,
+  "bootstrap_seed": 20261207,
+  "unit": "unique player/play observation",
+  "error": "mean error over three seeds",
+  "caveat": "Post-hoc descriptive analysis of locked test predictions; no fitting, no new model selection. Bins and subgroups are exploratory; no causal claims or multiple-testing-adjusted significance claims.",
+  "alignment_audit": "Full first-snap QB candidates audited; one multi-QB play and one alignment-sensitive observation, correctly classified in all seeds."
+}

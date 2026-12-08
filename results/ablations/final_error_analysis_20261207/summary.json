@@ -1,0 +1,46 @@
+{
+  "wideout": {
+    "observations": 6379,
+    "mean_error": 0.15446517217954747,
+    "persistent_errors": 568,
+    "any_errors": 1469,
+    "prediction_disagreement": 998,
+    "frame_gap_samples": 0,
+    "bootstrap": {
+      "games": 24,
+      "repetitions": 5000,
+      "accuracy": 0.8455348278204525,
+      "accuracy_interval": [
+        0.8388530696302567,
+        0.8520663848118296
+      ],
+      "hybrid_minus_lstm": 0.005016460260228876,
+      "paired_difference_interval": [
+        0.00021583248155409245,
+        0.01006063145932045
+      ]
+    }
+  },
+  "backfield": {
+    "observations": 927,
+    "mean_error": 0.11075152822725637,
+    "persistent_errors": 56,
+    "any_errors": 154,
+    "prediction_disagreement": 105,
+    "frame_gap_samples": 0,
+    "bootstrap": {
+      "games": 24,
+      "repetitions": 5000,
+      "accuracy": 0.8892484717727436,
+      "accuracy_interval": [
+        0.8743215138785932,
+        0.9035717485919099
+      ],
+      "hybrid_minus_lstm": 0.0050341603739661985,
+      "paired_difference_interval": [
+        -0.003964071214071213,
+        0.015450471501827741
+      ]
+    }
+  }
+}

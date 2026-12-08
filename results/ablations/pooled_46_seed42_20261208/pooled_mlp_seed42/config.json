@@ -1,0 +1,33 @@
+{
+  "model": "mlp",
+  "seed": 42,
+  "frame_cap": 46,
+  "classes": [
+    "ANGLE",
+    "CORNER",
+    "CROSS",
+    "FLAT",
+    "GO",
+    "HITCH",
+    "IN",
+    "OUT",
+    "POST",
+    "SCREEN",
+    "SLANT",
+    "WHEEL"
+  ],
+  "model_kwargs": {
+    "mlp_units": 224,
+    "dropout": 0.4
+  },
+  "learning_rate": 0.001,
+  "epochs": 35,
+  "batch_size": 32,
+  "early_stopping_patience": 5,
+  "parameters": 97836,
+  "train": 62542,
+  "dev": 6879,
+  "test": 7306,
+  "initialization": "fresh",
+  "normalization": "fit on real training frames only"
+}

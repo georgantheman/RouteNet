@@ -1,0 +1,37 @@
+{
+  "cohort": "Same eligible player/play observations as original study",
+  "frame_cap": 46,
+  "model_recipe": "Wideout selected hyperparameters reused for pooled models and any matched controls",
+  "models": [
+    "mlp",
+    "lstm"
+  ],
+  "seed": 42,
+  "classes": [
+    "ANGLE",
+    "CORNER",
+    "CROSS",
+    "FLAT",
+    "GO",
+    "HITCH",
+    "IN",
+    "OUT",
+    "POST",
+    "SCREEN",
+    "SLANT",
+    "WHEEL"
+  ],
+  "purpose": "Post-hoc exploratory comparison; benefit of splitting is not assumed",
+  "test_limitations": "Existing test results have already been inspected; no new independent confirmatory holdout.",
+  "original_backfield_confounds": "40-frame cap; FFN dropout .2 and learning rate .0003 rather than pooled .4/.001",
+  "matched_backfield_controls": false,
+  "inference_diagnostic": "Also evaluate a fixed alignment-based label mask on the same pooled probabilities; primary predictions remain unmasked.",
+  "capacity_limit": "Two separate networks have a larger total parameter budget than one pooled network.",
+  "alignment_mask_diagnostic": "The same pooled probabilities are also scored under the original fixed group-specific label sets. This diagnostic changes inference candidate labels only; unmasked predictions are the primary pooled result.",
+  "group_macro_f1": "Group-specific scores average over the original group label vocabulary; predictions outside it count as errors.",
+  "cohort_limit": "Original label-dependent route filters are retained to fix the cohort; this does not assess all raw routes or prove these restrictions universally valid.",
+  "unmasked_comparison": "Both pooled models and the original seed-42 separate models evaluated on the same player/play test observations, joined by gameId/playId/nflId.",
+  "interpretation": "These results compare existing recipes, not a proof that two networks are necessary. Fixed alignment masks recover much of the loss; original backfield baselines differ in frame cap and FFN hyperparameters, and two networks have more total parameters.",
+  "training_class_context": "WHEEL: 165/62542 pooled training observations (0.26%) versus 165/8216 backfield training observations (2.01%).",
+  "primary_models_trained": 2
+}

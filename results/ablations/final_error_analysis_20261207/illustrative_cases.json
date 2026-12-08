@@ -1,0 +1,46 @@
+[
+  {
+    "group": "wideout",
+    "gameId": 2018091001,
+    "playId": 2089,
+    "nflId": 2550597,
+    "sample_index": 3451,
+    "label": "POST",
+    "prediction": "GO",
+    "frames": 20,
+    "selection": "Lowest sample index with this confusion, all three seeds agree, within specified frame limit."
+  },
+  {
+    "group": "wideout",
+    "gameId": 2018120906,
+    "playId": 702,
+    "nflId": 2649,
+    "sample_index": 52382,
+    "label": "IN",
+    "prediction": "POST",
+    "frames": 19,
+    "selection": "Lowest sample index with this confusion, all three seeds agree, within specified frame limit."
+  },
+  {
+    "group": "backfield",
+    "gameId": 2018092309,
+    "playId": 1335,
+    "nflId": 2552429,
+    "sample_index": 1667,
+    "label": "SCREEN",
+    "prediction": "FLAT",
+    "frames": 14,
+    "selection": "Lowest sample index with this confusion, all three seeds agree, within specified frame limit."
+  },
+  {
+    "group": "backfield",
+    "gameId": 2018100704,
+    "playId": 4498,
+    "nflId": 2558116,
+    "sample_index": 2808,
+    "label": "OUT",
+    "prediction": "ANGLE",
+    "frames": 26,
+    "selection": "Lowest sample index with this confusion, all three seeds agree, within specified frame limit."
+  }
+]

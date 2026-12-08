@@ -1,0 +1,30 @@
+{
+  "mlp": {
+    "model_kwargs": {
+      "mlp_units": 224,
+      "dropout": 0.2
+    },
+    "learning_rate": 0.0003
+  },
+  "lstm": {
+    "model_kwargs": {
+      "dropout": 0.2
+    },
+    "learning_rate": 0.001
+  },
+  "image_cnn": {
+    "model_kwargs": {
+      "dense_units": 32,
+      "kernel_size": 5,
+      "dropout": 0.3
+    },
+    "learning_rate": 0.001
+  },
+  "cnn_lstm": {
+    "model_kwargs": {
+      "kernel_size": 5,
+      "dropout": 0.3
+    },
+    "learning_rate": 0.001
+  }
+}

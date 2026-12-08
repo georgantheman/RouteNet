@@ -1,0 +1,17 @@
+{
+  "data_dir": "/Users/georgewhite/Desktop/RouteNet/data/raw",
+  "output_dir": "/private/tmp/routenet-tuning-7ingx3wf/results",
+  "weeks": [
+    1,
+    2,
+    3
+  ],
+  "groups": [
+    "backfield",
+    "wideout"
+  ],
+  "epochs": 10,
+  "train_cap": 2000,
+  "dev_cap": 600,
+  "batch_size": 64
+}

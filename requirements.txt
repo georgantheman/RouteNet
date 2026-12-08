@@ -1,0 +1,7 @@
+# Runtime dependencies 
+numpy>=1.26,<2.2
+pandas>=2.2,<3
+scikit-learn>=1.2,<1.8
+tensorflow>=2.19,<2.20
+matplotlib>=3.8,<4
+seaborn>=0.13,<0.14

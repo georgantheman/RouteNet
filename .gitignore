@@ -1,0 +1,76 @@
+# Python and development caches
+__pycache__/
+*.py[cod]
+.ruff_cache/
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Local environments and credentials
+venv/
+.venv/
+.env/
+.env
+.env.*
+
+# Raw data 
+data/raw/
+data/processed/
+models/
+*.keras
+*.h5
+*.ckpt
+*.npz
+
+# Local logs and document build artifacts
+*.log
+*.aux
+*.out
+*.toc
+*.synctex.gz
+
+# System files
+.DS_Store
+
+# Generated results: keep only study settings, primary evidence, and summaries.
+/results/**
+!/results/ablations/
+
+# Separate models: selected settings, game partitions, scores, and test predictions.
+!/results/ablations/*_tuned/
+!/results/ablations/*_tuned/config.json
+!/results/ablations/*_tuned/split_manifest.csv
+!/results/ablations/*_tuned/results.csv
+!/results/ablations/*_tuned/summary.csv
+!/results/ablations/*_tuned/*_seed*/
+!/results/ablations/*_tuned/*_seed*/predictions.csv
+
+# Quick tuning: search scores, chosen settings, and original game assignments.
+!/results/ablations/quick_tuning_20261203/
+!/results/ablations/quick_tuning_20261203/run.json
+!/results/ablations/quick_tuning_20261203/*/
+!/results/ablations/quick_tuning_20261203/*/best_configs.json
+!/results/ablations/quick_tuning_20261203/*/split_manifest.csv
+!/results/ablations/quick_tuning_20261203/*/trials.csv
+
+# Pooled experiment: predictions needed by the comparison script and final tables.
+!/results/ablations/pooled_46_seed42_20261208/
+!/results/ablations/pooled_46_seed42_20261208/results.csv
+!/results/ablations/pooled_46_seed42_20261208/comparison_to_original_seed42.csv
+!/results/ablations/pooled_46_seed42_20261208/fixed_alignment_mask_diagnostic.csv
+!/results/ablations/pooled_46_seed42_20261208/training_class_distribution.csv
+!/results/ablations/pooled_46_seed42_20261208/protocol.json
+!/results/ablations/pooled_46_seed42_20261208/pooled_*_seed42/
+!/results/ablations/pooled_46_seed42_20261208/pooled_*_seed42/config.json
+!/results/ablations/pooled_46_seed42_20261208/pooled_*_seed42/results.csv
+!/results/ablations/pooled_46_seed42_20261208/pooled_*_seed42/predictions.csv
+
+# Error analysis: observation-level evidence, protocol, summary, and report figures.
+!/results/ablations/final_error_analysis_20261207/
+!/results/ablations/final_error_analysis_20261207/summary.json
+!/results/ablations/final_error_analysis_20261207/protocol.json
+!/results/ablations/final_error_analysis_20261207/illustrative_cases.json
+!/results/ablations/final_error_analysis_20261207/confusion_matrices.pdf
+!/results/ablations/final_error_analysis_20261207/persistent_error_examples.pdf
+!/results/ablations/final_error_analysis_20261207/backfield/
+!/results/ablations/final_error_analysis_20261207/wideout/
+!/results/ablations/final_error_analysis_20261207/*/observations.csv
